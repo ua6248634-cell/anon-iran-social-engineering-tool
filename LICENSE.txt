@@ -1,0 +1,28 @@
+ANON-IRAN — Ethical Security Engineering Platform
+Version 2.5.0
+
+LICENSE AND TERMS OF USE
+=========================
+
+This software is provided for AUTHORIZED security research, penetration 
+testing, and educational purposes ONLY.
+
+PERMITTED USE:
+- Security research on systems you own
+- Penetration testing with explicit written authorization
+- Educational and training environments
+- Capture The Flag (CTF) competitions
+
+PROHIBITED USE:
+- Unauthorized access to any computer system
+- Use against systems without explicit written permission
+- Any illegal activity under applicable law (CFAA, CMA, etc.)
+- Distribution for malicious purposes
+
+DISCLAIMER:
+The authors assume NO liability for misuse of this software.
+Users are solely responsible for compliance with all applicable laws.
+
+By installing this software, you agree to use it ethically and legally.
+
+PTES / OWASP Conduct Standard Applies.

@@ -1,0 +1,66 @@
+{
+  "name": "anon-iran",
+  "version": "2.5.0",
+  "description": "ANON-IRAN — Ethical Security Engineering Platform",
+  "main": "main.js",
+  "author": "ANON-IRAN Security",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --x64",
+    "build-portable": "electron-builder --win portable --x64",
+    "build-nsis": "electron-builder --win nsis --x64"
+  },
+  "build": {
+    "appId": "com.anon-iran.security",
+    "productName": "ANON-IRAN",
+    "copyright": "ANON-IRAN Ethical Security Platform",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        },
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "src/icon.ico",
+      "requestedExecutionLevel": "asInvoker"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "ANON-IRAN",
+      "installerIcon": "src/icon.ico",
+      "uninstallerIcon": "src/icon.ico",
+      "installerHeaderIcon": "src/icon.ico",
+      "deleteAppDataOnUninstall": false,
+      "license": "LICENSE.txt"
+    },
+    "portable": {
+      "artifactName": "ANON-IRAN-Portable-${version}.exe"
+    },
+    "extraMetadata": {
+      "version": "2.5.0"
+    }
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.0.0"
+  },
+  "dependencies": {
+    "electron-updater": "^6.1.0"
+  }
+}
